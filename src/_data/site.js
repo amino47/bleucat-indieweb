@@ -56,7 +56,7 @@ export default {
     // Works identically against webmention.io or a self-hosted mirror
     // (e.g. webmention.folk.zone). Swap these two URLs, the API
     // shape matches either way.
-    endpoint: "https://webmention.io/example.com/webmention",
+    endpoint: "https://webmention.io/ashellm.net/webmention",
     fetchApiBase: "https://webmention.io/api/mentions.jf2",
     // Never hardcode this. Set WEBMENTION_IO_TOKEN in your environment
     // (locally in `.env`, in Netlify's dashboard for production).
