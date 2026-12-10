@@ -7,6 +7,4 @@
 // site's actual topic (there are many, for every niche imaginable).
 
 export default [
-  { name: "IndieWeb Webring", url: "https://xn--sr8hvo.ws/" },
-  { name: "88x31.club", url: "https://88x31.club/", note: "a directory of 88x31 badges, not a webring itself, but the classic companion to one" }
 ];

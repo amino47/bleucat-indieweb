@@ -5,22 +5,21 @@
 // etc. Change your site's identity by editing this file, not the templates.
 
 export default {
-  title: "Your Site Name",
-  description: "One sentence about what this is.",
-  url: "https://example.com", // no trailing slash
+  title: "BleuCat's Den",
+  description: "A bunch of posts made about whatever I feel like, published whenever I feel like.",
+  url: "https://bleucat.nekoweb.org", // no trailing slash
   language: "en",
 
   // IndieWeb author h-card. Used in the footer, /about, and post bylines.
   // See https://indieweb.org/h-card
   author: {
-    name: "Your Name",
-    url: "https://example.com",
-    photo: "/assets/images/author.jpg",
-    email: "you@example.com",
+    name: "BleuCat",
+    url: "https://bleucat.nekoweb.org",
+    email: "web@ashellm.net",
     bio: "A short bio about you, shown on /about and in the post author card.",
     // rel="me" links. Used to verify your identity across sites (e.g. for
     // IndieAuth) and rendered in <head> and the footer h-card.
-    relMe: ["https://mastodon.social/@you", "https://github.com/you"]
+    relMe: ["https://gaygeek.social/@salwent", "https://github.com/amino47"]
   },
 
   seo: {
@@ -39,7 +38,7 @@ export default {
   // Source repo. Used by the hero's "Learn more" link, the colophon, and
   // the footer's "Source" link. Point this at your own fork once you have
   // one.
-  repoUrl: "https://github.com/brennanbrown/11ty-Indie-Web-Blog-Starter",
+  repoUrl: "https://github.com/amino47/bleucat-indieweb",
 
   // The dismissible intro banner shown on the homepage (see
   // partials/hero.njk). Meant to explain the starter to a first-time
@@ -47,12 +46,9 @@ export default {
   // Dismissing it is remembered in localStorage (progressive enhancement:
   // with JS off, it always shows, and there's no dismiss button).
   hero: {
-    enabled: true,
-    title: "Welcome to the IndieWeb 11ty Starter",
+    enabled: false,
+    title: "Welcome to BleuCat's Den!",
     body: "This is a minimal Eleventy starter for getting into the IndieWeb: microformats, webmentions, RSS, and build-time search, with no client-side JavaScript. Replace this hero and the rest of src/_data/site.js with your own once you're ready.",
-    features: "IndieWeb microformats (h-card/h-entry) · sending &amp; receiving webmentions · RSS + JSON feeds · build-time search via Pagefind · CSS-only dark mode · no client-side JavaScript.",
-    ctaText: "Read the README",
-    ctaUrl: "https://github.com/brennanbrown/11ty-Indie-Web-Blog-Starter#readme"
   },
 
   webmention: {
@@ -121,10 +117,4 @@ export default {
     url: "https://www.gnu.org/licenses/agpl-3.0.html"
   },
 
-  credits: {
-    madeBy: "Brennan Kenneth Brown",
-    madeByUrl: "https://brennan.day",
-    project: "Berry House",
-    projectUrl: "https://berryhouse.ca"
-  }
 };

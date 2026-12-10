@@ -8,7 +8,5 @@
 // resources list linked from this project's README.
 
 export default [
-  { name: "IndieWeb.org", url: "https://indieweb.org/" },
-  { name: "Kicks Condor", url: "https://www.kickscondor.com/" },
-  { name: "Robert Birming", url: "https://robertbirming.com/" }
+  { name: "alexwlchan.net", url: "https://alexwlchan.net/" },
 ];
