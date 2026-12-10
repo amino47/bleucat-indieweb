@@ -1,0 +1,42 @@
+name: Build 11ty and Deploy to Nekoweb
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+
+      - name: Persist Eleventy .cache folder
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: ${{ runner.os }}-eleventy-${{ github.sha }}
+          restore-keys: |
+            ${{ runner.os }}-eleventy-
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build 11ty site
+        run: npx @11ty/eleventy
+
+      - name: Deploy to Nekoweb
+        uses: mp-pinheiro/nekoweb-deploy@0.3.0
+        with:
+          API_KEY: ${{ secrets.NEKOWEB_API_KEY }}
+          BUILD_DIR: './_site'
+          DEPLOY_DIR: '/bleucat.nekoweb.org'
+          CLEANUP: 'True'
+          NEKOWEB_PAGENAME: 'bleucat'
