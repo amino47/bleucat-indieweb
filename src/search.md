@@ -33,12 +33,3 @@ title: Search
 </noscript>
 
 <hr>
-
-<p>This starter ships a build-time, no-server search using
-<a href="https://pagefind.app/">Pagefind</a>. It indexes your built site
-and needs no hosted infrastructure or API credentials.</p>
-
-<p>Want hosted search instead (e.g. Elasticsearch)? That trades this
-simplicity for real infrastructure: a running server, API credentials, and
-usually a serverless function to keep the key off the client. See
-`README.md` for the tradeoffs and how to wire it up.</p>
